@@ -43238,6 +43238,1392 @@
    "date": "2026-11-30",
    "etf": "00995A",
    "type": "INCREASE"
+  },
+  {
+   "close": 5305.0,
+   "code": "3653",
+   "date": "2026-12-01",
+   "etf": "00400A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 3975.0,
+   "code": "6515",
+   "date": "2026-12-01",
+   "etf": "00400A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 1930.0,
+   "code": "6805",
+   "date": "2026-12-01",
+   "etf": "00400A",
+   "type": "ADD"
+  },
+  {
+   "close": 222.5,
+   "code": "2313",
+   "date": "2026-12-01",
+   "etf": "00403A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 760.0,
+   "code": "1560",
+   "date": "2026-12-01",
+   "etf": "00403A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 571.0,
+   "code": "3711",
+   "date": "2026-12-01",
+   "etf": "00406A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 267.0,
+   "code": "1303",
+   "date": "2026-12-01",
+   "etf": "00406A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 1825.0,
+   "code": "3665",
+   "date": "2026-12-01",
+   "etf": "00406A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 792.0,
+   "code": "8046",
+   "date": "2026-12-01",
+   "etf": "00406A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 822.0,
+   "code": "6274",
+   "date": "2026-12-01",
+   "etf": "00406A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 607.0,
+   "code": "3189",
+   "date": "2026-12-01",
+   "etf": "00406A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 760.0,
+   "code": "1560",
+   "date": "2026-12-01",
+   "etf": "00406A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 175.0,
+   "code": "3264",
+   "date": "2026-12-01",
+   "etf": "00406A",
+   "type": "ADD"
+  },
+  {
+   "close": 200.0,
+   "code": "2449",
+   "date": "2026-12-01",
+   "etf": "00406A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 387.0,
+   "code": "2327",
+   "date": "2026-12-01",
+   "etf": "00406A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 153.0,
+   "code": "6147",
+   "date": "2026-12-01",
+   "etf": "00406A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 4160.0,
+   "code": "2454",
+   "date": "2026-12-01",
+   "etf": "00408A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 4230.0,
+   "code": "3661",
+   "date": "2026-12-01",
+   "etf": "00408A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 67.7,
+   "code": "2891",
+   "date": "2026-12-01",
+   "etf": "00408A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 822.0,
+   "code": "6274",
+   "date": "2026-12-01",
+   "etf": "00408A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 94.8,
+   "code": "2303",
+   "date": "2026-12-01",
+   "etf": "00408A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 807.0,
+   "code": "2357",
+   "date": "2026-12-01",
+   "etf": "00408A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 479.0,
+   "code": "6213",
+   "date": "2026-12-01",
+   "etf": "00408A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 102.5,
+   "code": "4904",
+   "date": "2026-12-01",
+   "etf": "00408A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 4230.0,
+   "code": "3661",
+   "date": "2026-12-01",
+   "etf": "00410A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 4160.0,
+   "code": "2454",
+   "date": "2026-12-01",
+   "etf": "00410A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 571.0,
+   "code": "3711",
+   "date": "2026-12-01",
+   "etf": "00410A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 537.0,
+   "code": "3105",
+   "date": "2026-12-01",
+   "etf": "00410A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 1165.0,
+   "code": "2308",
+   "date": "2026-12-01",
+   "etf": "00418A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 708.0,
+   "code": "3167",
+   "date": "2026-12-01",
+   "etf": "00418A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 347.0,
+   "code": "2455",
+   "date": "2026-12-01",
+   "etf": "00418A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 1140.0,
+   "code": "6442",
+   "date": "2026-12-01",
+   "etf": "00418A",
+   "type": "ADD"
+  },
+  {
+   "close": 4150.0,
+   "code": "2383",
+   "date": "2026-12-01",
+   "etf": "00981A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 1660.0,
+   "code": "6669",
+   "date": "2026-12-01",
+   "etf": "00981A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 607.0,
+   "code": "3189",
+   "date": "2026-12-01",
+   "etf": "00981A",
+   "type": "ADD"
+  },
+  {
+   "close": 1645.0,
+   "code": "3533",
+   "date": "2026-12-01",
+   "etf": "00981A",
+   "type": "ADD"
+  },
+  {
+   "close": 822.0,
+   "code": "6274",
+   "date": "2026-12-01",
+   "etf": "00982A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 81.3,
+   "code": "3702",
+   "date": "2026-12-01",
+   "etf": "00982A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 709.0,
+   "code": "4749",
+   "date": "2026-12-01",
+   "etf": "00982A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 4160.0,
+   "code": "2454",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 90.0,
+   "code": "6505",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 2280.0,
+   "code": "2330",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 571.0,
+   "code": "3711",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 47.9,
+   "code": "2618",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 760.0,
+   "code": "1560",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 59.1,
+   "code": "9933",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 5305.0,
+   "code": "3653",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 2900.0,
+   "code": "3017",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 528.0,
+   "code": "3044",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 430.0,
+   "code": "6672",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 85.0,
+   "code": "2006",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 56.6,
+   "code": "2609",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 1260.0,
+   "code": "6446",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 818.0,
+   "code": "3293",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 162.5,
+   "code": "2412",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 67.7,
+   "code": "2891",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 994.0,
+   "code": "2404",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 989.0,
+   "code": "2368",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 276.0,
+   "code": "6670",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 226.5,
+   "code": "2317",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 383.0,
+   "code": "3374",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 210.0,
+   "code": "4576",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 200.0,
+   "code": "2597",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 21.7,
+   "code": "1409",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 327.0,
+   "code": "6782",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 433.5,
+   "code": "7711",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 167.0,
+   "code": "3231",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 123.5,
+   "code": "3045",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 387.0,
+   "code": "1476",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 1825.0,
+   "code": "3665",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 695.0,
+   "code": "6526",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 364.0,
+   "code": "8464",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 102.5,
+   "code": "4904",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 528.0,
+   "code": "2207",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 45.2,
+   "code": "8415",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 1650.0,
+   "code": "2345",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 200.0,
+   "code": "2449",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 175.0,
+   "code": "3264",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 106.0,
+   "code": "9917",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 65.3,
+   "code": "3149",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 4755.0,
+   "code": "3008",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 190.0,
+   "code": "5903",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 576.0,
+   "code": "6531",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "ADD"
+  },
+  {
+   "close": 618.0,
+   "code": "2395",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 7845.0,
+   "code": "2059",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 101.0,
+   "code": "2615",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 444.0,
+   "code": "5434",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 34.3,
+   "code": "2887",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 373.0,
+   "code": "6196",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 1660.0,
+   "code": "6669",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 44.35,
+   "code": "2027",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 95.3,
+   "code": "5351",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 242.5,
+   "code": "4967",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 63.3,
+   "code": "1301",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 30.6,
+   "code": "1605",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 215.0,
+   "code": "2301",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 72.2,
+   "code": "2347",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 81.3,
+   "code": "3702",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 209.0,
+   "code": "3006",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 96.5,
+   "code": "5871",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 220.0,
+   "code": "6197",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 70.7,
+   "code": "5904",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 48.6,
+   "code": "2634",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 89.9,
+   "code": "2637",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 25.95,
+   "code": "2801",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 450.0,
+   "code": "3034",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 141.0,
+   "code": "3265",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 30.7,
+   "code": "2883",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 355.0,
+   "code": "6415",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 37.0,
+   "code": "2890",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 822.0,
+   "code": "6274",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 321.0,
+   "code": "3450",
+   "date": "2026-12-01",
+   "etf": "00984A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 2280.0,
+   "code": "2330",
+   "date": "2026-12-01",
+   "etf": "00985A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 94.8,
+   "code": "2303",
+   "date": "2026-12-01",
+   "etf": "00985A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 571.0,
+   "code": "3711",
+   "date": "2026-12-01",
+   "etf": "00985A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 1140.0,
+   "code": "6442",
+   "date": "2026-12-01",
+   "etf": "00985A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 1165.0,
+   "code": "2308",
+   "date": "2026-12-01",
+   "etf": "00985A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 369.0,
+   "code": "2408",
+   "date": "2026-12-01",
+   "etf": "00985A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 1680.0,
+   "code": "3081",
+   "date": "2026-12-01",
+   "etf": "00985A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 122.0,
+   "code": "2344",
+   "date": "2026-12-01",
+   "etf": "00985A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 537.0,
+   "code": "3105",
+   "date": "2026-12-01",
+   "etf": "00985A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 226.5,
+   "code": "2317",
+   "date": "2026-12-01",
+   "etf": "00985A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 25.3,
+   "code": "1101",
+   "date": "2026-12-01",
+   "etf": "00985A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 267.0,
+   "code": "1303",
+   "date": "2026-12-01",
+   "etf": "00987A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 7845.0,
+   "code": "2059",
+   "date": "2026-12-01",
+   "etf": "00987A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 407.5,
+   "code": "4958",
+   "date": "2026-12-01",
+   "etf": "00991A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 387.0,
+   "code": "1476",
+   "date": "2026-12-01",
+   "etf": "00991A",
+   "type": "ADD"
+  },
+  {
+   "close": 37.85,
+   "code": "2892",
+   "date": "2026-12-01",
+   "etf": "00991A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 4230.0,
+   "code": "3661",
+   "date": "2026-12-01",
+   "etf": "00992A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 167.0,
+   "code": "3231",
+   "date": "2026-12-01",
+   "etf": "00992A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 347.0,
+   "code": "2455",
+   "date": "2026-12-01",
+   "etf": "00992A",
+   "type": "ADD"
+  },
+  {
+   "close": 122.0,
+   "code": "2344",
+   "date": "2026-12-01",
+   "etf": "00992A",
+   "type": "ADD"
+  },
+  {
+   "close": 130.5,
+   "code": "2351",
+   "date": "2026-12-01",
+   "etf": "00992A",
+   "type": "ADD"
+  },
+  {
+   "close": 1830.0,
+   "code": "8299",
+   "date": "2026-12-01",
+   "etf": "00992A",
+   "type": "ADD"
+  },
+  {
+   "close": 528.0,
+   "code": "3044",
+   "date": "2026-12-01",
+   "etf": "00992A",
+   "type": "ADD"
+  },
+  {
+   "close": 618.0,
+   "code": "2395",
+   "date": "2026-12-01",
+   "etf": "00992A",
+   "type": "ADD"
+  },
+  {
+   "close": 4150.0,
+   "code": "2383",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 1720.0,
+   "code": "3491",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 537.0,
+   "code": "3105",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 6150.0,
+   "code": "3443",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 781.0,
+   "code": "3037",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 607.0,
+   "code": "3189",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 571.0,
+   "code": "3711",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 267.0,
+   "code": "1303",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 1825.0,
+   "code": "3665",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 2900.0,
+   "code": "3017",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 4750.0,
+   "code": "6223",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 369.0,
+   "code": "2408",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 5305.0,
+   "code": "3653",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 792.0,
+   "code": "8046",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 7845.0,
+   "code": "2059",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 122.0,
+   "code": "2344",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 11190.0,
+   "code": "5274",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 1830.0,
+   "code": "8299",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 989.0,
+   "code": "2368",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 90.0,
+   "code": "6505",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 1680.0,
+   "code": "3081",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 855.0,
+   "code": "3406",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 822.0,
+   "code": "6274",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 618.0,
+   "code": "2395",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 407.5,
+   "code": "4958",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 1930.0,
+   "code": "6805",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 4755.0,
+   "code": "3008",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 1650.0,
+   "code": "2345",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "ADD"
+  },
+  {
+   "close": 94.8,
+   "code": "2303",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "ADD"
+  },
+  {
+   "close": 167.0,
+   "code": "3231",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "ADD"
+  },
+  {
+   "close": 1110.0,
+   "code": "8996",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 1260.0,
+   "code": "6446",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "ADD"
+  },
+  {
+   "close": 65.1,
+   "code": "2885",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 1165.0,
+   "code": "2308",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 2865.0,
+   "code": "6510",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 81.3,
+   "code": "3702",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 1660.0,
+   "code": "6669",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "ADD"
+  },
+  {
+   "close": 347.0,
+   "code": "2455",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 30.7,
+   "code": "2883",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 311.0,
+   "code": "8021",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 174.5,
+   "code": "3036",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "ADD"
+  },
+  {
+   "close": 44.35,
+   "code": "2027",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "ADD"
+  },
+  {
+   "close": 140.5,
+   "code": "2881",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 479.0,
+   "code": "6213",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 994.0,
+   "code": "2404",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 4230.0,
+   "code": "3661",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 760.0,
+   "code": "1560",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 355.0,
+   "code": "6415",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 153.0,
+   "code": "6147",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 215.0,
+   "code": "2301",
+   "date": "2026-12-01",
+   "etf": "00993A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 4160.0,
+   "code": "2454",
+   "date": "2026-12-01",
+   "etf": "00994A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 4230.0,
+   "code": "3661",
+   "date": "2026-12-01",
+   "etf": "00994A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 822.0,
+   "code": "6274",
+   "date": "2026-12-01",
+   "etf": "00994A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 94.8,
+   "code": "2303",
+   "date": "2026-12-01",
+   "etf": "00994A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 479.0,
+   "code": "6213",
+   "date": "2026-12-01",
+   "etf": "00994A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 807.0,
+   "code": "2357",
+   "date": "2026-12-01",
+   "etf": "00994A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 67.7,
+   "code": "2891",
+   "date": "2026-12-01",
+   "etf": "00994A",
+   "type": "REMOVE"
+  },
+  {
+   "close": 11190.0,
+   "code": "5274",
+   "date": "2026-12-01",
+   "etf": "00995A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 792.0,
+   "code": "8046",
+   "date": "2026-12-01",
+   "etf": "00995A",
+   "type": "DECREASE"
+  },
+  {
+   "close": 4230.0,
+   "code": "3661",
+   "date": "2026-12-01",
+   "etf": "00995A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 81.3,
+   "code": "3702",
+   "date": "2026-12-01",
+   "etf": "00995A",
+   "type": "INCREASE"
+  },
+  {
+   "close": 347.0,
+   "code": "2455",
+   "date": "2026-12-01",
+   "etf": "00995A",
+   "type": "INCREASE"
   }
  ]
 }
