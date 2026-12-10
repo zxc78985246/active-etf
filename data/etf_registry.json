@@ -176,6 +176,24 @@
   "status": "active",
   "tw_weight": 40.43
  },
+ "00421A": {
+  "adapter": "jpmorgan",
+  "code": "00421A",
+  "first_snapshot_date": null,
+  "issuer": "摩根",
+  "market": "foreign",
+  "name": "主動摩根日本鑫收",
+  "status": "active"
+ },
+ "00422A": {
+  "adapter": "jpmorgan",
+  "code": "00422A",
+  "first_snapshot_date": null,
+  "issuer": "摩根",
+  "market": "tw",
+  "name": "主動摩根歐洲鑫收",
+  "status": "active"
+ },
  "00980A": {
   "adapter": "nomura",
   "code": "00980A",
